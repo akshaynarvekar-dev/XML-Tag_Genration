@@ -1,0 +1,52 @@
+F:\Projects\SCADA\Rimtex_Surat_Mill\Application\MES-iCan_Prototype\Ver 1.0\02082019\Wise Solution\ErrorLogger\bin\Debug\ErrorLogger.dll
+F:\Projects\SCADA\Rimtex_Surat_Mill\Application\MES-iCan_Prototype\Ver 1.0\02082019\Wise Solution\ErrorLogger\bin\Debug\ErrorLogger.pdb
+F:\Projects\SCADA\Rimtex_Surat_Mill\Application\MES-iCan_Prototype\Ver 1.0\02082019\Wise Solution\ErrorLogger\obj\Debug\ErrorLogger.csprojAssemblyReference.cache
+F:\Projects\SCADA\Rimtex_Surat_Mill\Application\MES-iCan_Prototype\Ver 1.0\02082019\Wise Solution\ErrorLogger\obj\Debug\ErrorLogger.csproj.CoreCompileInputs.cache
+F:\Projects\SCADA\Rimtex_Surat_Mill\Application\MES-iCan_Prototype\Ver 1.0\02082019\Wise Solution\ErrorLogger\obj\Debug\ErrorLogger.dll
+F:\Projects\SCADA\Rimtex_Surat_Mill\Application\MES-iCan_Prototype\Ver 1.0\02082019\Wise Solution\ErrorLogger\obj\Debug\ErrorLogger.pdb
+D:\Projects\Rimtex\14082019\Wise Solution\ErrorLogger\bin\Debug\ErrorLogger.dll
+D:\Projects\Rimtex\14082019\Wise Solution\ErrorLogger\bin\Debug\ErrorLogger.pdb
+D:\Projects\Rimtex\14082019\Wise Solution\ErrorLogger\obj\Debug\ErrorLogger.csprojAssemblyReference.cache
+D:\Projects\Rimtex\14082019\Wise Solution\ErrorLogger\obj\Debug\ErrorLogger.csproj.CoreCompileInputs.cache
+D:\Projects\Rimtex\14082019\Wise Solution\ErrorLogger\obj\Debug\ErrorLogger.dll
+D:\Projects\Rimtex\14082019\Wise Solution\ErrorLogger\obj\Debug\ErrorLogger.pdb
+D:\Projects\Rimtex\Wise Solution\ErrorLogger\bin\Debug\ErrorLogger.dll
+D:\Projects\Rimtex\Wise Solution\ErrorLogger\bin\Debug\ErrorLogger.pdb
+D:\Projects\Rimtex\Wise Solution\ErrorLogger\obj\Debug\ErrorLogger.csproj.CoreCompileInputs.cache
+D:\Projects\Rimtex\Wise Solution\ErrorLogger\obj\Debug\ErrorLogger.dll
+D:\Projects\Rimtex\Wise Solution\ErrorLogger\obj\Debug\ErrorLogger.pdb
+E:\Projects\SCADA\Rimtex_Surat_Mill\Application\MES-iCan_Prototype\Ver 1.0\WISE\ErrorLogger\bin\Debug\ErrorLogger.dll
+E:\Projects\SCADA\Rimtex_Surat_Mill\Application\MES-iCan_Prototype\Ver 1.0\WISE\ErrorLogger\bin\Debug\ErrorLogger.pdb
+E:\Projects\SCADA\Rimtex_Surat_Mill\Application\MES-iCan_Prototype\Ver 1.0\WISE\ErrorLogger\obj\Debug\ErrorLogger.csproj.CoreCompileInputs.cache
+E:\Projects\SCADA\Rimtex_Surat_Mill\Application\MES-iCan_Prototype\Ver 1.0\WISE\ErrorLogger\obj\Debug\ErrorLogger.dll
+E:\Projects\SCADA\Rimtex_Surat_Mill\Application\MES-iCan_Prototype\Ver 1.0\WISE\ErrorLogger\obj\Debug\ErrorLogger.pdb
+E:\Projects\SCADA\Rimtex_Surat_Mill\Application\MES-iCan_Prototype\Ver 1.0\WISE\ErrorLogger\obj\Debug\ErrorLogger.csprojAssemblyReference.cache
+I:\ProtovecWork\WISE18082020\WISE\ErrorLogger\bin\Debug\ErrorLogger.dll
+I:\ProtovecWork\WISE18082020\WISE\ErrorLogger\bin\Debug\ErrorLogger.pdb
+I:\ProtovecWork\WISE18082020\WISE\ErrorLogger\obj\Debug\ErrorLogger.csprojAssemblyReference.cache
+I:\ProtovecWork\WISE18082020\WISE\ErrorLogger\obj\Debug\ErrorLogger.csproj.CoreCompileInputs.cache
+I:\ProtovecWork\WISE18082020\WISE\ErrorLogger\obj\Debug\ErrorLogger.dll
+I:\ProtovecWork\WISE18082020\WISE\ErrorLogger\obj\Debug\ErrorLogger.pdb
+C:\ProtovecWork\Backup_HardDiskCrash\Wise_Final\WISE18082020\WISE\ErrorLogger\bin\Debug\ErrorLogger.dll
+C:\ProtovecWork\Backup_HardDiskCrash\Wise_Final\WISE18082020\WISE\ErrorLogger\bin\Debug\ErrorLogger.pdb
+C:\ProtovecWork\Backup_HardDiskCrash\Wise_Final\WISE18082020\WISE\ErrorLogger\obj\Debug\ErrorLogger.csprojAssemblyReference.cache
+C:\ProtovecWork\Backup_HardDiskCrash\Wise_Final\WISE18082020\WISE\ErrorLogger\obj\Debug\ErrorLogger.csproj.CoreCompileInputs.cache
+C:\ProtovecWork\Backup_HardDiskCrash\Wise_Final\WISE18082020\WISE\ErrorLogger\obj\Debug\ErrorLogger.dll
+C:\ProtovecWork\Backup_HardDiskCrash\Wise_Final\WISE18082020\WISE\ErrorLogger\obj\Debug\ErrorLogger.pdb
+E:\shubham\WISE\WISE\ErrorLogger\bin\Debug\ErrorLogger.dll
+E:\shubham\WISE\WISE\ErrorLogger\bin\Debug\ErrorLogger.pdb
+E:\shubham\WISE\WISE\ErrorLogger\obj\Debug\ErrorLogger.csproj.CoreCompileInputs.cache
+E:\shubham\WISE\WISE\ErrorLogger\obj\Debug\ErrorLogger.dll
+E:\shubham\WISE\WISE\ErrorLogger\obj\Debug\ErrorLogger.pdb
+E:\Project\1 FINAL WORKING BACKUPS\Wise\WISE\ErrorLogger\bin\Debug\ErrorLogger.dll
+E:\Project\1 FINAL WORKING BACKUPS\Wise\WISE\ErrorLogger\bin\Debug\ErrorLogger.pdb
+E:\Project\1 FINAL WORKING BACKUPS\Wise\WISE\ErrorLogger\obj\Debug\ErrorLogger.csprojAssemblyReference.cache
+E:\Project\1 FINAL WORKING BACKUPS\Wise\WISE\ErrorLogger\obj\Debug\ErrorLogger.csproj.CoreCompileInputs.cache
+E:\Project\1 FINAL WORKING BACKUPS\Wise\WISE\ErrorLogger\obj\Debug\ErrorLogger.dll
+E:\Project\1 FINAL WORKING BACKUPS\Wise\WISE\ErrorLogger\obj\Debug\ErrorLogger.pdb
+E:\samruddhi\WISE TESTING\WISE\WISE\WISE\ErrorLogger\bin\Debug\ErrorLogger.dll
+E:\samruddhi\WISE TESTING\WISE\WISE\WISE\ErrorLogger\bin\Debug\ErrorLogger.pdb
+E:\samruddhi\WISE TESTING\WISE\WISE\WISE\ErrorLogger\obj\Debug\ErrorLogger.csprojAssemblyReference.cache
+E:\samruddhi\WISE TESTING\WISE\WISE\WISE\ErrorLogger\obj\Debug\ErrorLogger.csproj.CoreCompileInputs.cache
+E:\samruddhi\WISE TESTING\WISE\WISE\WISE\ErrorLogger\obj\Debug\ErrorLogger.dll
+E:\samruddhi\WISE TESTING\WISE\WISE\WISE\ErrorLogger\obj\Debug\ErrorLogger.pdb

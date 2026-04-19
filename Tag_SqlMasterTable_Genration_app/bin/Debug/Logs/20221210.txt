@@ -1,0 +1,5 @@
+>> 2022-12-10 17:53:56 Error CreateAlarmTags()         # Column 'Alarm Group' does not belong to table . #  
+>> 2022-12-10 17:54:06 Error Create_SCADA_DIGITAL_TAGS()   # Column 'Continuous' does not belong to table . #  
+>> 2022-12-10 17:54:06 Error Create_SCADA_Analog_TAGS()   # Column 'Continuous' does not belong to table . #  
+>> 2022-12-10 17:54:06 Error Create_Events_TAGS()      # Column 'Event Group' does not belong to table . #  
+>> 2022-12-10 17:54:06 Error Create_Datalog_TAGS()     # Column 'GROUP' does not belong to table . #  

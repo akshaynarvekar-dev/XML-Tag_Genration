@@ -1,0 +1,27 @@
+>> 2022-12-27 15:07:53 Error CreateAlarmTags()         # Column 'Continuous' does not belong to table . #  
+>> 2022-12-27 15:08:03 Error Create_SCADA_DIGITAL_TAGS()   # Column 'Datatype' does not belong to table . #  
+>> 2022-12-27 15:08:03 In 'ANALOG TAGS Sheet' for column  Description=YEAR of load generation PLC Address is missing at position 1                      
+>> 2022-12-27 15:08:03 In 'ANALOG TAGS Sheet' for column  Description=MONTH of load generation PLC Address is missing at position 2                      
+>> 2022-12-27 15:08:03 In 'ANALOG TAGS Sheet' for column  Description=DATE of load generation PLC Address is missing at position 3                      
+>> 2022-12-27 15:08:03 In 'ANALOG TAGS Sheet' for column  Description=HOUR of load generation PLC Address is missing at position 4                      
+>> 2022-12-27 15:08:03 In 'ANALOG TAGS Sheet' for column  Description=MINUTE of load generation PLC Address is missing at position 5                      
+>> 2022-12-27 15:08:03 In 'ANALOG TAGS Sheet' for column  Description=SECOND of load generation PLC Address is missing at position 6                      
+>> 2022-12-27 15:08:04 Error Create_Events_TAGS()      # Column 'Continuous' does not belong to table . #  
+>> 2022-12-27 15:11:25 Error CreateAlarmTags()         # Column 'Continuous' does not belong to table . #  
+>> 2022-12-27 15:11:25 Error Create_SCADA_DIGITAL_TAGS()   # Column 'Datatype' does not belong to table . #  
+>> 2022-12-27 15:11:25 In 'ANALOG TAGS Sheet' for column  Description=YEAR of load generation PLC Address is missing at position 1                      
+>> 2022-12-27 15:11:25 In 'ANALOG TAGS Sheet' for column  Description=MONTH of load generation PLC Address is missing at position 2                      
+>> 2022-12-27 15:11:25 In 'ANALOG TAGS Sheet' for column  Description=DATE of load generation PLC Address is missing at position 3                      
+>> 2022-12-27 15:11:25 In 'ANALOG TAGS Sheet' for column  Description=HOUR of load generation PLC Address is missing at position 4                      
+>> 2022-12-27 15:11:25 In 'ANALOG TAGS Sheet' for column  Description=MINUTE of load generation PLC Address is missing at position 5                      
+>> 2022-12-27 15:11:25 In 'ANALOG TAGS Sheet' for column  Description=SECOND of load generation PLC Address is missing at position 6                      
+>> 2022-12-27 15:11:26 Error Create_Events_TAGS()      # Column 'Continuous' does not belong to table . #  
+>> 2022-12-27 18:13:47 Error CreateAlarmTags()         # Column 'Continuous' does not belong to table . #  
+>> 2022-12-27 18:13:57 Error Create_SCADA_DIGITAL_TAGS()   # Column 'Datatype' does not belong to table . #  
+>> 2022-12-27 18:13:57 In 'ANALOG TAGS Sheet' for column  Description=YEAR of load generation PLC Address is missing at position 7                      
+>> 2022-12-27 18:13:57 In 'ANALOG TAGS Sheet' for column  Description=MONTH of load generation PLC Address is missing at position 8                      
+>> 2022-12-27 18:13:57 In 'ANALOG TAGS Sheet' for column  Description=DATE of load generation PLC Address is missing at position 9                      
+>> 2022-12-27 18:13:57 In 'ANALOG TAGS Sheet' for column  Description=HOUR of load generation PLC Address is missing at position 10                      
+>> 2022-12-27 18:13:57 In 'ANALOG TAGS Sheet' for column  Description=MINUTE of load generation PLC Address is missing at position 11                      
+>> 2022-12-27 18:13:57 In 'ANALOG TAGS Sheet' for column  Description=SECOND of load generation PLC Address is missing at position 12                      
+>> 2022-12-27 18:13:57 Error Create_Events_TAGS()      # Column 'Continuous' does not belong to table . #  
